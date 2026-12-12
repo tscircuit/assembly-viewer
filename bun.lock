@@ -20,6 +20,7 @@
         "@vitejs/plugin-react": "^4.3.4",
         "circuit-json": "^0.0.569",
         "circuit-to-svg": "^0.0.479",
+        "format-si-unit": "0.0.14",
         "react": "18",
         "react-cosmos": "^6.2.1",
         "react-cosmos-plugin-vite": "^6.2.0",
@@ -421,7 +422,7 @@
 
     "foreground-child": ["foreground-child@3.3.1", "", { "dependencies": { "cross-spawn": "^7.0.6", "signal-exit": "^4.0.1" } }, "sha512-gIXjKqtFuWEgzFRJA9WCQeSJLZDjgJUOMCMzxtvFq/37KojM1BFGufqsCy0r4qSQmYLsZYMeyRqzIWOMup03sw=="],
 
-    "format-si-unit": ["format-si-unit@0.0.2", "", { "peerDependencies": { "typescript": "^5.0.0" } }, "sha512-eTUhJ/54h7G42BKAsjYfbnKKTBdhfc8/4qkibPisFT/umACUxU1KDqCes7mUg8lBjacXGLYyn0ZuybnffjfOsA=="],
+    "format-si-unit": ["format-si-unit@0.0.14", "", { "peerDependencies": { "typescript": "^5.0.0" } }, "sha512-HjWPswASCwjjZtEOLugBXENtV0MeySzXVUQKJREhr5N0moWatjBYshTgfetUnPYl07nFgq3uEACsXffA9oE5Hw=="],
 
     "forwarded": ["forwarded@0.2.0", "", {}, "sha512-buRG0fpBtRHSTCOASe6hD258tEubFoRLb4ZNA6NxMVHNw2gOcwHo9wyablzMzOA5z9xA9L1KNjk/Nt6MT9aYow=="],
 
@@ -760,6 +761,8 @@
     "@tscircuit/core/@tscircuit/props": ["@tscircuit/props@0.0.122", "", { "peerDependencies": { "@tscircuit/layout": "*", "circuit-json": "*", "react": "*", "zod": "*" } }, "sha512-3joaesB282VFAeh4OBw3vw2I+7WJqgkhGy2rVtk4U1palIMVN4HMbG/wxD3sq/0ewRypoFvd22Rhp+sQN4lTyQ=="],
 
     "@tscircuit/core/circuit-json": ["circuit-json@0.0.122", "", { "dependencies": { "nanoid": "^5.0.7", "zod": "^3.23.6" } }, "sha512-mt6tRcZZWn+soxhscFRscCq/utQi0PPnSNsKIansiwRVz8/ed41Y0CKLVz4aKRJMqOLl+0hjT8SE2qWiarG21w=="],
+
+    "@tscircuit/core/format-si-unit": ["format-si-unit@0.0.2", "", { "peerDependencies": { "typescript": "^5.0.0" } }, "sha512-eTUhJ/54h7G42BKAsjYfbnKKTBdhfc8/4qkibPisFT/umACUxU1KDqCes7mUg8lBjacXGLYyn0ZuybnffjfOsA=="],
 
     "@tscircuit/core/react-reconciler": ["react-reconciler@0.29.2", "", { "dependencies": { "loose-envify": "^1.1.0", "scheduler": "^0.23.2" }, "peerDependencies": { "react": "^18.3.1" } }, "sha512-zZQqIiYgDCTP/f1N/mAR10nJGrPD2ZR+jDSEsKWJHYC7Cm2wodlwbR3upZRdC3cjIjSlTLNVyO7Iu0Yy7t2AYg=="],
 

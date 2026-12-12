@@ -26,6 +26,7 @@
     "@vitejs/plugin-react": "^4.3.4",
     "circuit-json": "^0.0.569",
     "circuit-to-svg": "^0.0.479",
+    "format-si-unit": "0.0.14",
     "react": "18",
     "react-cosmos": "^6.2.1",
     "react-cosmos-plugin-vite": "^6.2.0",
